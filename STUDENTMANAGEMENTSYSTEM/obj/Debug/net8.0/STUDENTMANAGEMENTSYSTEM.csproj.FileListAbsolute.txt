@@ -1,0 +1,14 @@
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\bin\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.exe
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\bin\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.deps.json
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\bin\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.runtimeconfig.json
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\bin\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.dll
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\bin\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.pdb
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\obj\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\obj\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.AssemblyInfoInputs.cache
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\obj\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.AssemblyInfo.cs
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\obj\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.csproj.CoreCompileInputs.cache
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\obj\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.dll
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\obj\Debug\net8.0\refint\STUDENTMANAGEMENTSYSTEM.dll
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\obj\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.pdb
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\obj\Debug\net8.0\STUDENTMANAGEMENTSYSTEM.genruntimeconfig.cache
+C:\Visual Studio Code\C#\StudentGradeManagement\STUDENTMANAGEMENTSYSTEM\obj\Debug\net8.0\ref\STUDENTMANAGEMENTSYSTEM.dll
